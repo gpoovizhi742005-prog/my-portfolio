@@ -1,0 +1,23 @@
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logo-icon {
+  color: #38bdf8;
+  font-size: 35px;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.logo:hover {
+  color: #1d4ed8;
+}
+
+.logo:hover .logo-icon {
+  color: #1d4ed8;
+}
+

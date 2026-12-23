@@ -1,0 +1,161 @@
+
+.home {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  padding: 60px 8%;
+  background: #0f172a;
+  color: rgb(103, 64, 113);
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h3 {
+  color: #3f6591;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.home-content h1 {
+  font-size: 65px;
+  font-weight: 800;
+  margin: 10px 0;
+  color: #38bdf8;
+}
+
+.home-content h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  margin-bottom: 30px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #401942;
+  color: #4b6bb7;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgb(94, 131, 193);
+  transform: translateY(-4px);
+}
+
+.home-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #38bdf8;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .home-content h1 {
+    font-size: 45px;
+  }
+
+  .home-content h2 {
+    font-size: 22px;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  .home-image img {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+
+/* Text Animation */
+.home-content {
+  animation: slideLeft 1s ease;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Profile Image Animation */
+.home-image {
+  animation: slideRight 1s ease;
+}
+
+.home-image img {
+  box-shadow: 0 0 30px #38bdf8;
+  transition: 0.4s ease;
+}
+
+.home-image img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 50px #38bdf8;
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Button Animation */
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px #38bdf8;
+}
+
+.home {
+  min-height: 90vh;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  padding: 60px 8%;
+  background: #0f172a;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}

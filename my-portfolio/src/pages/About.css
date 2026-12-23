@@ -1,0 +1,145 @@
+
+.about {
+  min-height: 100vh;
+  padding: 70px 8%;
+  background: #0b1120;
+  color: white;
+}
+
+/* Heading */
+.about-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-heading h1 {
+  font-size: 45px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-heading p {
+  color: #94a3b8;
+  font-size: 17px;
+}
+
+/* Main Layout */
+.about-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* About Content */
+.about-content h2 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.about-content h2 span {
+  color: #38bdf8;
+}
+
+.about-content h3 {
+  color: #a78bfa;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+/* Resume Button */
+.about-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 25px #38bdf8;
+}
+
+/* Information Cards */
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.about-card {
+  padding: 25px;
+  background: #151f35;
+  border: 1px solid #263653;
+  border-radius: 15px;
+  transition: 0.4s;
+  animation: fadeUp 0.8s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+.about-card h3 {
+  color: #38bdf8;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.about-card h4 {
+  color: #a78bfa;
+  margin-bottom: 8px;
+}
+
+.about-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about {
+    padding: 45px 20px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-heading h1 {
+    font-size: 35px;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+}
